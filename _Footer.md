@@ -1,0 +1,1 @@
+_Copyright &copy; 2020 NriotHrreion <[nriot233@outlook.com](mailto:nriot233@outlook.com)>_
