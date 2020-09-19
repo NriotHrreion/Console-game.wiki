@@ -1,4 +1,4 @@
-#### [返回 Wiki主页](https://github.com/NriotHrreion/Console-game/wiki)
+#### [返回Wiki主页](https://github.com/NriotHrreion/Console-game/wiki)
 
 ### 不妨来看看其他工程?
 
