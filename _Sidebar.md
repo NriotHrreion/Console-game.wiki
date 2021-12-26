@@ -2,6 +2,6 @@
 
 ### 不妨来看看其他工程?
 
+- [ICraft-App](https://github.com/NriotHrreion/ICraft-App)
+- [Snake-ts](https://github.com/NriotHrreion/Snake-ts)
 - [Nocp-startpage](https://github.com/NriotHrreion/Nocp-startpage)
-- [cssid.js](https://github.com/NriotHrreion/cssid.js)
-- [nocp-log](https://github.com/NriotHrreion/nocp-log)
