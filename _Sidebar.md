@@ -2,6 +2,6 @@
 
 ### 不妨来看看其他工程?
 
-- [ICraft-App](https://github.com/NriotHrreion/ICraft-App)
+- [Calcium 计算器](https://github.com/nocpiun/calcium)
+- [Ferrum Explorer](https://github.com/nocpiun/ferrum)
 - [Snake-ts](https://github.com/NriotHrreion/Snake-ts)
-- [Nocp-startpage](https://github.com/NriotHrreion/Nocp-startpage)
